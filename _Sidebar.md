@@ -1,1 +1,1 @@
-[Smart Contract](https://www.GitHub.com/johnmateer/erc20/MateerCryptocurrency.sol)
+[Smart Contract](https://github.com/johnmateer/erc20/blob/main/MateerCryptocurrency.sol)
