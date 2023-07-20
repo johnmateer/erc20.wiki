@@ -1,4 +1,4 @@
-[Smart Contract](https://github.com/johnmateer/erc20/blob/main/MateerCryptocurrency.sol)
+[Mateer Crypto Smart Contract](https://github.com/johnmateer/erc20/blob/main/MateerCryptocurrency.sol)
 
 [John Mateer (musician)](https://en.wikipedia.org/wiki/John_Mateer_(musician))
 
